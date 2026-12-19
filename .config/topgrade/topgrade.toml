@@ -139,7 +139,7 @@ cleanup = true
 [commands]
 # "Python Environment" = "~/dev/.env/bin/pip install -i https://pypi.python.org/simple -U --upgrade-strategy eager jupyter"
 # "Custom command using interactive shell (unix)" = "-i vim_upgrade"
-"1 Rebuild Old Packages" = "oldrebuild 180"
+"1 Rebuild Old Packages" = "sudo oldrebuild 180"
 "2 Rebuild Live Packages" = "sudo emerge --oneshot --getbinpkg=n --usepkg=n @smart-live-rebuild"
 "3 Emerge Depclean" = "sudo emerge --verbose=n --depclean"
 "4 Emerge Preserved Rebuild" = "sudo emerge --oneshot --getbinpkg=n --usepkg=n @preserved-rebuild"
